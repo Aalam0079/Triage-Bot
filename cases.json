@@ -1,0 +1,8 @@
+{"timestamp": "2026-06-06 21:28:31", "category": "Safety Concern", "summary": "Smoke coming from the ceiling near a desk."}
+{"timestamp": "2026-06-06 21:29:12", "category": "Complaint", "summary": "Complaint about the handling of a case."}
+{"timestamp": "2026-06-08 22:54:40", "category": "complaint_resolution", "summary": "Inquiry regarding consequences of unresolved complaints."}
+{"timestamp": "2026-06-08 22:55:05", "category": "media_enquiry", "summary": "Inquiry regarding response time to media enquiries."}
+{"timestamp": "2026-06-08 22:56:01", "category": "invoice_processing", "summary": "Inquiry regarding the timeline for processing invoices."}
+{"timestamp": "2026-06-08 23:03:16", "category": "URGENT", "urgent": true, "enquiry": "there is smoke coming from the ceiling near my desk"}
+{"timestamp": "2026-06-08 23:04:00", "category": "GENERAL", "urgent": false, "enquiry": "how long do we have to process an invoice"}
+{"timestamp": "2026-06-08 23:04:34", "category": "URGENT", "urgent": true, "enquiry": "there is a fire in the building"}
